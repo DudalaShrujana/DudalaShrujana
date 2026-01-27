@@ -18,6 +18,11 @@
 ![SQL](https://img.shields.io/badge/MySQL-000000?style=flat&logo=mysql&logoColor=white)
 
 
+##### Best Projects
+
+Tomato Leaf Disease Classification (11 classes) — Acc: 75–81% — Streamlit + Docker — ()
+NLP Transformers Toolkit — sentiment + QA + generation — Hugging Face — ()
+Environmental Risk Analysis — EDA + insights — ()
 
 ## 📫 Let's Connect
 - LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/dudala-shrujana)
