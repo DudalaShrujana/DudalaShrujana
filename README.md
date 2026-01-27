@@ -20,9 +20,8 @@
 
 ##### Best Projects
 
-Tomato Leaf Disease Classification (11 classes) — Acc: 75–81% — Streamlit + Docker — ()
-NLP Transformers Toolkit — sentiment + QA + generation — Hugging Face — ()
-Environmental Risk Analysis — EDA + insights — ()
+Tomato Leaf Disease Classification (11 classes) — Acc: 75–81% — Streamlit + Docker — ( https://github.com/DudalaShrujana/tomato-leaf-disease-classification.git) .
+NLP Transformers Toolkit — sentiment + QA + generation — Hugging Face — (https://github.com/DudalaShrujana/NLP-Transformers-Toolkit.git).
 
 ## 📫 Let's Connect
 - LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/dudala-shrujana)
