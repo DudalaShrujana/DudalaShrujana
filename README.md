@@ -1,36 +1,33 @@
-## Hi, I'm Shrujana Dudala 👋
+# Shrujana Dudala
 
-**AI/ML & Cloud Application Engineer** | Building production GenAI, NLP, and data systems.
+Python developer building GenAI applications, machine learning systems and backend APIs.
 
-- 🎓 **Education:** B.Tech in CSE (AI & ML), SVIT Hyderabad (Class of 2026)
-- 🚀 **Focus Areas:** LLM Applications, RAG Pipelines, Cloud-Native APIs, Predictive ML
-- 🛠️ **Core Stack:** Python, SQL, FastAPI, Docker, Google Cloud (Run, Vertex AI, Firestore, BigQuery)
-- 📍 **Location:** Hyderabad, India
+B.Tech in Computer Science (AI & ML), Swami Vivekananda Institute of Technology, Hyderabad (2026). Based in Hyderabad, India. Open to entry-level roles and remote opportunities in Python, backend and GenAI engineering.
 
----
+## Projects
 
-### 🛠️ Tech Stack
+| Project | What it does | Engineering notes | Stack |
+|---|---|---|---|
+| [Startup Idea Advisor](https://github.com/DudalaShrujana/startup-idea-advisor) ([live demo](https://startup-idea-advisor.streamlit.app/)) | Multi-turn Gemini app for startup ideation, risk analysis and roadmaps | Prompt templates, regex masking of emails and phone numbers before prompts are sent, on-demand AI fact-check and personal-data scan, conversation export, optional Firestore storage | Python, Streamlit, Gemini API, Firestore |
+| [Tomato Plant Disease Detection](https://github.com/DudalaShrujana/tomato-disease-detection) | Classifies tomato leaf images into 11 classes (10 diseases and healthy), showing top-3 probabilities with a confidence threshold | Found and fixed a silent class-count mismatch between the trained model and the label list, added runtime output-shape validation, cached model loading, Docker | Python, TensorFlow/Keras, Streamlit, Docker, Git LFS |
+| [Dynamic Pricing Optimization](https://github.com/DudalaShrujana/Dynamic_Pricing_Optimization) | Price and demand modelling, price optimization, forecasting and product clustering on 50,000 retail records | Chronological train/test split, training-only preprocessing, leakage removal; post-leakage unit-price RF (R² = 0.9992, RMSE = 1.70) and XGBoost (R² = 0.9989, RMSE = 1.97), demand RF (R² = 0.9962), SARIMAX forecasts, KMeans segments, permutation importance | Python, pandas, scikit-learn, XGBoost, statsmodels |
+| [Student CRUD API](https://github.com/DudalaShrujana/student-crud-api) | REST API for managing student records | Input validation, duplicate-email protection, error responses for missing records, persistent SQLite storage, interactive API docs | FastAPI, Pydantic, SQLite |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+## How I work
 
----
+- **Validate assumptions in code.** In the tomato classifier, a model and label list that disagreed on the number of classes failed silently. I traced it to the dataset folders and added a runtime shape check.
+- **Prevent leakage by design.** In the pricing project I split data by time, fit preprocessing on training data only, excluded target-derived columns from the features and checked post-leakage metrics.
+- **Handle user data deliberately.** The Advisor masks emails and phone numbers before sending prompts, and its README states what that masking does not catch.
+- **Document limitations.** Each project README says what the project does not do yet.
 
-### 📌 Featured Engineering Projects
+## Core stack
 
-- **[Ideathon AI Innovation Hub](https://github.com/DudalaShrujana/ideathon-ai-app)** — Serverless multi-turn GenAI platform built with **Streamlit, Vertex AI (Gemini 2.5), Firebase Auth, and Cloud Firestore**, deployed on **Google Cloud Run**.
-- **[Dynamic Pricing Optimization](https://github.com/DudalaShrujana/Dynamic_Pricing_Optimization)** — Retail forecasting & pricing engine benchmarking **XGBoost, Random Forest, and Ridge Regression** across 50,000+ records ($R^2 = 0.9998$).
-- **[Tomato Leaf Disease Detection](https://github.com/DudalaShrujana/tomato-leaf-disease-classification)** — 11-class **TensorFlow CNN** classifier packaged in **Docker** with a real-time **Streamlit** inference UI.
-- **[NLP Transformers Toolkit](https://github.com/DudalaShrujana/NLP-Transformers-Toolkit)** — Modular pipelines for Sentiment Analysis, Question-Answering, and Text Generation using **Hugging Face Transformers**.
+- **Languages:** Python, SQL
+- **Machine learning:** TensorFlow/Keras, scikit-learn, XGBoost, statsmodels, pandas, NumPy
+- **GenAI:** Gemini API, prompt design, multi-turn conversation handling
+- **Backend:** FastAPI, Pydantic, SQLite
+- **Tools:** Streamlit, Docker, Git and Git LFS
 
----
+## Contact
 
-### 📫 Connect With Me
-
-- **LinkedIn:** [linkedin.com/in/dudala-shrujana](https://www.linkedin.com/in/dudala-shrujana)
-- **Email:** shrujana25@gmail.com
+[LinkedIn](https://www.linkedin.com/in/dudala-shrujana) | shrujana25@gmail.com
